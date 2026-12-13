@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @Adusumilli Chetan Chowdary                                          <img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/cb594da8-a963-4cb6-bda9-7910654e2ff1" />
-
+- 👋 Hi, I’m @Adusumilli Chetan Chowdary 
 - 👀 I’m interested in ...Cyber Security domine
 - 🌱 I’m currently learning ...Cyber Security
 - 💞️ I’m looking to collaborate on ...IT Sector     
